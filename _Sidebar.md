@@ -1,5 +1,5 @@
 * Introduction to behaviour trees
-* LegendPlugin node documentation
+* [LegendPlugin node documentation](https://github.com/MattFiler/LegendPlugin/wiki/LegendPlugin-Node-Documentation)
 * Behaviour tree workflow
 
 ***
