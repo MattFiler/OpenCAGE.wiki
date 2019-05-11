@@ -1,0 +1,28 @@
+* Introduction to behaviour trees
+* LegendPlugin node documentation
+* Behaviour tree workflow
+
+***
+
+* Introduction to character configurations
+* Editing difficulty settings
+* Editing senses
+* Editing alien configurations
+* Editing vision properties
+* Editing character attributes 
+* Editing locomotion configurations
+
+***
+
+* Introduction to inventory settings
+* Editing item and inventory settings
+* Editing weapon ammo configurations
+
+***
+
+* Introduction to core game configurations
+* Editing movie playlists
+* Editing lighting and character shading settings
+* Editing blueprint recipes
+* Editing graphical settings
+* Editing hack tool difficulties
