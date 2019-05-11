@@ -40,13 +40,13 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** 
 * **Options:** 
 ### DEBUG MENU - LINK ITEM
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** N/A
+* **Description:** Adds an item to the debug menu system, was utilised during development for toggling entity behaviours at runtime. Debug menu is no longer functional.
+* **Options:** Text to display in the menu (also used to identify it to the conditional operator).
 ### DESPAWN
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Despawns the current entity if executed.
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### DONE SYSTEMATIC SEARCH
 * **Intended character:** 
 * **Description:** 
@@ -60,9 +60,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** Returns a fail from the branch's current operation. The opposite of the SUCCESS node.
 * **Options:** N/A
 ### FORCE IDLE
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Forces the entity to go into its idle state.
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### GET OUT OF THE WAY
 * **Intended character:** 
 * **Description:** 
@@ -136,9 +136,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** 
 * **Options:** 
 ### MOVE TO FRONTSTAGE VIA VENT CLOSEST TO PLAYER
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Alien
+* **Description:** Moves the alien back to the frontstage area from backstage, using a valid vent that is the closest to the player.
+* **Options:** Shutdown speed request time (graceful/expedient/critical), the reason to lock the selected vent (prevents other aliens using it).
 ### MOVE TO MOST RECENT SENSED POSITION
 * **Intended character:** 
 * **Description:** 
@@ -156,9 +156,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** 
 * **Options:** 
 ### MOVE WITH GAMEPAD
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Allows programmer control of an NPC via a gamepad. Seems to be disabled in the shipping build.
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### NOTIFY SQUAD
 * **Intended character:** 
 * **Description:** 
@@ -280,9 +280,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 Conditions (under the category NodeGroupConditions) are decision nodes which switch a branch's path depending on a certain logical condition.
 
 ### ALIEN CAN PERFORM ACTION
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Alien
+* **Description:** Returns true if the specified action can be performed, false if not.
+* **Options:** The "alien action" to check.
 ### ALLOWED TO ATTACK TARGET
 * **Intended character:** 
 * **Description:** 
@@ -308,13 +308,13 @@ Conditions (under the category NodeGroupConditions) are decision nodes which swi
 * **Description:** 
 * **Options:** 
 ### ANOTHER ALIEN IS ATTACKING THIS TARGET
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Alien
+* **Description:** Returns true if another alien is already attacking the entity's target (shouldn't let multiple aliens attack one target).
+* **Options:** N/A
 ### CAN BE CONTROLLED BY GAMEPAD
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Checks to see if the entity can be controlled via gamepad - seems like this would've been toggled in the now disabled debug menu.
+* **Options:** N/A
 ### CAN BREAK OUT
 * **Intended character:** 
 * **Description:** 
@@ -336,9 +336,9 @@ Conditions (under the category NodeGroupConditions) are decision nodes which swi
 * **Description:** 
 * **Options:** 
 ### DEBUG MENU CHECK
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** N/A
+* **Description:** Checks to see if an options is enabled/disabled in the now disabled debug menu.
+* **Options:** The menu text of the debug menu option.
 ### EVENT A OCCURRED AFTER EVENT B
 * **Intended character:** 
 * **Description:** 
