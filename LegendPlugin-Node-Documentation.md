@@ -6,11 +6,11 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### AFFECTED BY FLAMETHROWER
 * **Intended character:** Alien
 * **Description:** Creates a flamethrower reaction for use outside of vents.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### AFFECTED BY FLAMETHROWER IN VENT
 * **Indended character:** Alien
 * **Description:** Creates a flamethrower reaction for use in vents.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### ASSERT
 * **Intended character:** N/A
 * **Description:** Throws an assertion within the code to terminate an action. Would have been used for debugging invalid logical operations such as failing to pathfind during development.
@@ -18,19 +18,19 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### BACKSTAGE ALIEN RESPONSE
 * **Intended character:** Human NPC
 * **Description:** Triggers a response to hearing the alien backstage. This should be used after notifying the squad of the backstage alien discovery.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### BACKSTAGE AREA SWEEP
 * **Intended character:** Alien
 * **Description:** Forces the alien to perform a sweep of the backstage area.
-* **Options:** Sweep with/without killtraps (vent grabs), shutdown speed request (graceful/expedient/critical).
+* **Options:** Sweep with/without killtraps (vent grabs), shutdown speed request.
 ### BREAK OUT
 * **Intended character:** Alien
 * **Description:** Performs a breakout action, part of the hit-and-run mechanic when an alien knocks the player down after being flamed. 
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### BROKEN COVER
 * **Intended character:** Human NPC
 * **Description:** Breaks the entity out of cover.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### CHANGE COVER
 * **Intended character:** Human NPC
 * **Description:** Changes the entity's current cover if another valid cover location is available (this condition should be checked first).
@@ -38,7 +38,7 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### DEAD
 * **Intended character:** Any
 * **Description:** Performs the death action for the current entity.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### DEBUG MENU - LINK ITEM
 * **Intended character:** N/A
 * **Description:** Adds an item to the debug menu system, was utilised during development for toggling entity behaviours at runtime. Debug menu is no longer functional.
@@ -46,7 +46,7 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### DESPAWN
 * **Intended character:** Any
 * **Description:** Despawns the current entity if executed.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### DONE SYSTEMATIC SEARCH
 * **Intended character:** Human NPC / Android
 * **Description:** Alerts other systems that the entity has finished its systematic search operation.
@@ -62,83 +62,83 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### FORCE IDLE
 * **Intended character:** Any
 * **Description:** Forces the entity to go into its idle state.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### GET OUT OF THE WAY
 * **Intended character:** Human NPC / Android
 * **Description:** Tries to move the entity out of the way of action.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### HIT TARGET AND RUN
 * **Intended character:** 
 * **Description:** 
 * **Options:** 
 ### IDLE
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Puts the entity into its idle state (seems to differ to FORCE IDLE in that requesting only IDLE may be overridden by other ongoing logic).
+* **Options:** Shutdown speed request time.
 ### IDLE IN COVER
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any (only humans use cover)
+* **Description:** Puts the entity into its idle state while in cover.
+* **Options:** Shutdown speed request time.
 ### IDLE TIME
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Puts the entity into an idle state for a specified amount of time.
+* **Options:** Time to be idle for, the time to account for noise, and shutdown speed request time.
 ### IDLE TIME FACING SUSPICIOUS ITEM
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Puts the entity into an idle state for a specified amount of time while facing a suspicious item, and optionally waits for the team's arrival to leave idle.
+* **Options:** Time to be idle for, the time to account for noise, shutdown speed request time, and if we should wait for team members to route to the suspicious item.
 ### IDLE TIME FACING TARGET
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Puts the entity into an idle state for a specified amount of time while facing its current target.
+* **Options:** Time to be idle for, the time to account for noise, and shutdown speed request time.
 ### IDLE TIME FACING TARGET OUTSIDE COMBAT AREA
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any (only used by androids)
+* **Description:** Puts an entity into an idle state for a specified amount of time while facing its current target that is outside the entity's combat area.
+* **Options:** The tolerance for facing direction, the time to account for noise, the threshold qualifier type, the time to idle, and shutdown speed request time.
 ### IDLE TIME FACING TARGET'S MOST RECENT SENSED POSITION
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any (only used by androids)
+* **Description:** Puts an entity into an idle state for a specified amount of time while facing its current target's latest sensed position.
+* **Options:** The tolerance for facing direction, the time to account for noise, the threshold qualifier type, the time to idle, and shutdown speed request time.
 ### LISTENING IN CONVERSATION
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC / Android
+* **Description:** Sets the entity's current action to be the listener in a conversation.
+* **Options:** Shutdown speed request time.
 ### MAKE AGGRESSIVE
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Actions the entity to become aggressive.
+* **Options:** N/A
 ### MELEE ATTACK
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Performs a melee attack of a specified type.
+* **Options:** The attack type to perform, and shutdown speed request time.
 ### MOVE IN DIRECTION
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Moves the entity in a specified direction over a specified distance with a specified speed. Intended for debugging, but is still functional.
+* **Options:** The direction, speed, and distance to move, and shutdown speed request time.
 ### MOVE THROUGH TARGET
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Moves through a target's location at a specified speed. Will probably want to attack once we get to the target.
+* **Options:** The speed to move at, and shutdown speed request time.
 ### MOVE TO ATTACK TARGET
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
-### MOE TO BACKSTAGE VIA VENT CLOSEST TO ALIEN
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any (only used for alien)
+* **Description:** Move from the current entity's position to the target's position for an attack. Allows for a custom stopping distance to smooth the transition to kill.
+* **Options:** The option to play a stopping animation, the distance to stop at, the speed to move at, and shutdown speed request time.
+### MOVE TO BACKSTAGE VIA VENT CLOSEST TO ALIEN
+* **Intended character:** Alien
+* **Description:** Moves the alien backstage from frontstage using the closest valid vent to itself.
+* **Options:** Shutdown speed request time, the reason to lock the selected vent (prevents other aliens using it).
 ### MOVE TO CONVERSATION
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC / Android
+* **Description:** Moves the entity to the conversation's location at a specified speed.
+* **Options:** Speed to move to the conversation, and shutdown speed request time.
 ### MOVE TO COVER
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC
+* **Description:** Moves the entity into cover if it is available (should be checked first with a conditional node).
+* **Options:** Shutdown speed request time.
 ### MOVE TO FRONTSTAGE VIA VENT CLOSEST TO PLAYER
 * **Intended character:** Alien
 * **Description:** Moves the alien back to the frontstage area from backstage, using a valid vent that is the closest to the player.
-* **Options:** Shutdown speed request time (graceful/expedient/critical), the reason to lock the selected vent (prevents other aliens using it).
+* **Options:** Shutdown speed request time, the reason to lock the selected vent (prevents other aliens using it).
 ### MOVE TO MOST RECENT SENSED POSITION
 * **Intended character:** 
 * **Description:** 
@@ -158,7 +158,7 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### MOVE WITH GAMEPAD
 * **Intended character:** Any
 * **Description:** Allows programmer control of an NPC via a gamepad. Seems to be disabled in the shipping build.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### NOTIFY SQUAD
 * **Intended character:** 
 * **Description:** 
@@ -174,11 +174,11 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### PLAY ANIMATION TREE AND FACE TARGET
 * **Intended character:** Any
 * **Description:** Plays an animation tree while facing target. This is a functionality which was seemingly intended to be implemented further but reworked during development as only stun uses this functionality in the final game.
-* **Options:** Animation callback, animation tree, and shutdown speed request time (graceful/expedient/critical).
+* **Options:** Animation callback, animation tree, and shutdown speed request time.
 ### PLAYER CONTROLLER
 * **Intended character:** Player
 * **Description:** This places the player controller on the entity with this behaviour tree. Should only be given to the player, as that's who the camera is attached to.
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### PRIMARY DAMAGE CONTROL RESPONSE
 * **Intended character:** 
 * **Description:** 
@@ -198,7 +198,7 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 ### SCRIPT
 * **Intended character:** Any
 * **Description:** Perform the entity's active script if one exists (conditional node should be used to check this first).
-* **Options:** Shutdown speed request time (graceful/expedient/critical).
+* **Options:** Shutdown speed request time.
 ### SET FRAME FLAG
 * **Intended character:** 
 * **Description:** 
@@ -268,9 +268,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** 
 * **Options:** 
 ### WEAPON EQUIP
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC
+* **Description:** Actions the entity to equip (or unequip) its current weapon, intended for aggressive use.
+* **Options:** If the weapon should be equipped or unequpped, and shutdown speed request time.
 
 
 ***
@@ -713,25 +713,73 @@ Conditions (under the category NodeGroupConditions) are decision nodes which swi
 
 
 ## Decorators
-wip
+Decorator nodes (NodeGroupDecorators) transform the result of their child. A decorator node can only have one child.
 
-### blah
-desc
-### blah
-desc
+### AGGRESSION ESCALATION
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### AWARENESS STATE
+* **Intended character:** 
+* **Description:** 
+* **Options:**
+### BRANCH
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### LOCK BEST VENTS
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### MOOD
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### PERCENTAGE
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### SQUAD SEARCH
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### SUSPICIOUS ITEM IN PROGRESS
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### TIMER
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+
+
+***
+
 
 ## Selectors
-wip
+Selector nodes (NodeGroupSelectors) are composite nodes. A selector node will return a SUCCESS if any of its children do. The children are executed in order and execution is stopped as soon as a child returns SUCCESS.
 
-### blah
-desc
-### blah
-desc
+### LINEAR SELECTOR
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### PERCENTAGE SELECTOR
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+
+
+***
+
 
 ## Sequences
-wip
+Sequence nodes (NodeGroupSequences) are also composite nodes. A sequence node is effectively an AND statement and requires all of its children to return SUCCESS.
 
-### blah
-desc
-### blah
-desc
+### LINEAR SEQUENCE
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
+### STATELESS SEQUENCE
+* **Intended character:** 
+* **Description:** 
+* **Options:** 
