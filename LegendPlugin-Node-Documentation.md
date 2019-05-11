@@ -24,21 +24,21 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** Forces the alien to perform a sweep of the backstage area.
 * **Options:** Sweep with/without killtraps (vent grabs), shutdown speed request (graceful/expedient/critical).
 ### BREAK OUT
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Alien
+* **Description:** Performs a breakout action, part of the hit-and-run mechanic when an alien knocks the player down after being flamed. 
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### BROKEN COVER
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC
+* **Description:** Breaks the entity out of cover.
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### CHANGE COVER
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC
+* **Description:** Changes the entity's current cover if another valid cover location is available (this condition should be checked first).
+* **Options:** N/A
 ### DEAD
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Performs the death action for the current entity.
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### DEBUG MENU - LINK ITEM
 * **Intended character:** N/A
 * **Description:** Adds an item to the debug menu system, was utilised during development for toggling entity behaviours at runtime. Debug menu is no longer functional.
@@ -48,13 +48,13 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** Despawns the current entity if executed.
 * **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### DONE SYSTEMATIC SEARCH
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC / Android
+* **Description:** Alerts other systems that the entity has finished its systematic search operation.
+* **Options:** N/A
 ### EXPIRE TIMER
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Sets a specified logic timer as expired.
+* **Options:** The timer to expire.
 ### FAIL
 * **Intended character:** Any
 * **Description:** Returns a fail from the branch's current operation. The opposite of the SUCCESS node.
@@ -64,9 +64,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** Forces the entity to go into its idle state.
 * **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### GET OUT OF THE WAY
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC / Android
+* **Description:** Tries to move the entity out of the way of action.
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### HIT TARGET AND RUN
 * **Intended character:** 
 * **Description:** 
@@ -172,9 +172,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** 
 * **Options:** 
 ### PLAY ANIMATION TREE AND FACE TARGET
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Plays an animation tree while facing target. This is a functionality which was seemingly intended to be implemented further but reworked during development as only stun uses this functionality in the final game.
+* **Options:** Animation callback, animation tree, and shutdown speed request time (graceful/expedient/critical).
 ### PLAYER CONTROLLER
 * **Intended character:** Player
 * **Description:** This places the player controller on the entity with this behaviour tree. Should only be given to the player, as that's who the camera is attached to.
@@ -196,9 +196,9 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** 
 * **Options:**
 ### SCRIPT
-* **Intended character:** 
-* **Description:** 
-* **Options:**  
+* **Intended character:** Any
+* **Description:** Perform the entity's active script if one exists (conditional node should be used to check this first).
+* **Options:** Shutdown speed request time (graceful/expedient/critical).
 ### SET FRAME FLAG
 * **Intended character:** 
 * **Description:** 
