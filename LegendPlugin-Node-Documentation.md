@@ -1,4 +1,17 @@
-This page details available nodes within LegendPlugin for modding Alien: Isolation behaviour trees. Some nodes roles are presumed and may have slight variations when actually used. Certain nodes are "built for purpose" and will crash the game if used incorrectly - be aware of this when modding! The reset button is your friend.
+This page details available nodes within LegendPlugin for modding Alien: Isolation behaviour trees. Some nodes roles are presumed and may have slight variations when actually used. Certain nodes are "built for purpose" and will crash the game if used incorrectly.
+
+** This page is currently under construction, and not all nodes are documented! **
+
+Common recurrences to note: 
+* Stopping distance: this is the distance as which the entity will begin to stop its movement in order to smooth the transition from active to idle (or attack). Can be used in conjunction with configured locomotion settings.
+    * It is also common to have the option to play a stopping animation or not, which will further smooth the transition with a bespoke animation. This may not be required if straight switching to a kill sequence.
+* Shutdown speed: a number of nodes allow for a shutdown speed request, this is believed to be how the node is cancelled by other nodes: E.G. if a move to attack is performed, it will want to be quickly shut down by a death action.
+* Debug menu: the debug menu is a functionality to display behaviour options in-game and toggle them at runtime. Through modding, the debug menu can be accessed in the shipped game - but is non-functional. Nodes still exist for creating the debug menu options and checking if they are enabled at runtime, however without the functioning menu, they are redundant.
+* Squad: human and android entities have squads which allows for coordination when attacking or becoming alert to an environmental state. Squads can be notified of each individual's current state, and individuals can also perform actions differently dependant on their squad being present or not (E.G. a human may want to wait to attack until it has other squad members for backup).
+    * This is believed to link to the "alliance groups" which you can modify within the tool's character attribute editor.
+* Objectives: each entity can have an internal objective such as get to cover, get to a safe zone, etc. This gives the entity an internal motivation while performing other actions.
+
+Feel free to open an issue on the repo if you feel a node needs more cover in the documentation, or if any information given here is inaccurate.
 
 ## Actions
 Actions (under the category NodeGroupActions) are terminating nodes that perform certain logic within the behaviour tree. They end a branch and cannot lead to other nodes.
@@ -45,7 +58,7 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Options:** Text to display in the menu (also used to identify it to the conditional operator).
 ### DESPAWN
 * **Intended character:** Any
-* **Description:** Despawns the current entity if executed.
+* **Description:** Despawns the current entity.
 * **Options:** Shutdown speed request time.
 ### DONE SYSTEMATIC SEARCH
 * **Intended character:** Human NPC / Android
@@ -140,29 +153,29 @@ Actions (under the category NodeGroupActions) are terminating nodes that perform
 * **Description:** Moves the alien back to the frontstage area from backstage, using a valid vent that is the closest to the player.
 * **Options:** Shutdown speed request time, the reason to lock the selected vent (prevents other aliens using it).
 ### MOVE TO MOST RECENT SENSED POSITION
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Moves the entity to the target's last sensed position at a specified speed, with the option of approaching while aimed (acting hostile).
+* **Options:** The speed to move at, if the entity should approach aimed, and shutdown speed request time.
 ### MOVE TO NEAREST STANDING POINT TO TARGET
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Moves the entity to the nearest standing point to the target - useful for driving tension while hiding.
+* **Options:** The speed to move at, the stopping distance, if a stopping animation should play, and shutdown speed request time.
 ### MOVE TO OBJECTIVE
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Moves the entity to its current objective (an objective being to get to a safe area, get to cover, etc).
+* **Options:** The speed to move at, the type of objective to move to, and shutdown speed request time.
 ### MOVE TO TARGET
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Any
+* **Description:** Moves the entity to its current target at a specified speed with a specified stopping distance.
+* **Options:** The speed to move at, the stopping distance, if a stopping animation should play, and shutdown speed request time.
 ### MOVE WITH GAMEPAD
 * **Intended character:** Any
 * **Description:** Allows programmer control of an NPC via a gamepad. Seems to be disabled in the shipping build.
 * **Options:** Shutdown speed request time.
 ### NOTIFY SQUAD
-* **Intended character:** 
-* **Description:** 
-* **Options:** 
+* **Intended character:** Human NPC / Android
+* **Description:** Notifies the entity's squad of its current combat state, allows for squad coordination when an event occurs (E.G. hearing the alien backstage, becoming aggressive, etc).
+* **Options:** The current combat state to notify the squad about.
 ### PERFORM AMBUSH
 * **Intended character:** 
 * **Description:** 
