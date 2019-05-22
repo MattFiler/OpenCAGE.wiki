@@ -7,7 +7,7 @@
 * Introduction to character configurations
 * Editing difficulty settings
 * Editing senses
-* Editing alien configurations
+* [Editing alien configurations](https://github.com/MattFiler/LegendPlugin/wiki/Editing-Alien-Configurations)
 * Editing vision properties
 * Editing character attributes 
 * Editing locomotion configurations
