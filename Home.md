@@ -1,5 +1,3 @@
-# Alien: Isolation Mod Tools
-
 ### This project allows simple creation, distribution and installation of mods for Alien: Isolation.
 
 The Alien: Isolation mod tools allow the modification of...
