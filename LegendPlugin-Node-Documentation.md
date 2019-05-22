@@ -1,6 +1,6 @@
 This page details available nodes within LegendPlugin for modding Alien: Isolation behaviour trees. Some nodes roles are presumed and may have slight variations when actually used. Certain nodes are "built for purpose" and will crash the game if used incorrectly.
 
-** This page is currently under construction, and not all nodes are documented! **
+**This page is currently under construction, and not all nodes are documented!**
 
 Common recurrences to note: 
 * Stopping distance: this is the distance as which the entity will begin to stop its movement in order to smooth the transition from active to idle (or attack). Can be used in conjunction with configured locomotion settings.
