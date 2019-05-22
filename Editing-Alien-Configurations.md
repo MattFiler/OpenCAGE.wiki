@@ -1,7 +1,5 @@
 <img align="right" src="https://i.imgur.com/mL5m6nM.png" width="50%">
 
-# Alien Configuration Editor
-
 This page covers the functionality of the Alien Configuration editor. Some properties roles are presumed, so may be inaccurate. If any issues are spotted, please raise them on the GitHub Issues tab.
 
 The alien configuration is split into frontstage and backstage states, both of which are described below. Further core alien configurations can be carried out within the Character Attribute Editor, with other parameters being available across a number of other editors such as the Sense Editor and Vision Editor.
