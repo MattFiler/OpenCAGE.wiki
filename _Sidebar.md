@@ -25,4 +25,4 @@
 * Editing lighting and character shading settings
 * Editing blueprint recipes
 * Editing graphical settings
-* Editing hack tool difficulties
+* [Editing hack tool difficulties](https://github.com/MattFiler/LegendPlugin/wiki/Editing-hack-tool-difficulties)
