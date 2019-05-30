@@ -1,4 +1,4 @@
-Intro text
+The Hack Tool Editor allows for customisation of the in-game door hacking minigames. These minigames require the user to put a marker within a specified "selection angle" using either their gamepad's thumbstick or mouse, and then match a series of randomly generated glyphs within an allotted time. A range of parameters can be customised to change the difficulties of the minigames, and the tool's varying upgrade levels can also be modified to max-out at different minigame difficulties.
 
 ## Tool Level Difficulties
 This specifies what puzzle difficulties each hack tool version can access. For example, if you have upgraded to hack tool level 3 (acquired in-game later in the campaign), you will be able to complete the hack puzzles with a maximum difficulty level of 10 (by default). Changing these maximum difficulty numbers will allow you to access more or less puzzles with each hack tool version: so if you want to make all puzzles accessible to the default hack tool, for example, change all max difficulties to 99.
