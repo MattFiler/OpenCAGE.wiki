@@ -4,6 +4,8 @@ This page covers the functionality of the Alien Configuration editor. Some prope
 
 The alien configuration is split into frontstage and backstage states, both of which are described below. Further core alien configurations can be carried out within the Character Attribute Editor, with other parameters being available across a number of other editors such as the Sense Editor and Vision Editor.
 
+To load a configuration to edit, select one in the top right dropdown and press "Load Config". Configurations define the different alien behaviour types and are seemingly changed during gameplay depending on the situation. For example, when in the scripted vent section that is part of the Crew Expendable DLC, the configuration "CREWEXPENDABLE_VENT" will be used.
+
 # Frontstage Alien Configuration
 The alien's "frontstage" state is active when it is out of the vents and can be visible by the player. A number of parameters are available for this state to ensure that encounters are tense and that scare is kept to the max!
 
