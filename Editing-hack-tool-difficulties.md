@@ -1,3 +1,5 @@
+<img align="right" src="https://i.imgur.com/Q7Xh0E6.png" width="50%">
+
 The Hack Tool Editor allows for customisation of the in-game door hacking minigames. These minigames require the user to put a marker within a specified "selection angle" using either their gamepad's thumbstick or mouse, and then match a series of randomly generated glyphs within an allotted time. A range of parameters can be customised to change the difficulties of the minigames, and the tool's varying upgrade levels can also be modified to max-out at different minigame difficulties.
 
 ## Tool Level Difficulties
