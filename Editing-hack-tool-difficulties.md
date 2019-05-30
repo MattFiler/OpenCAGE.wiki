@@ -42,7 +42,7 @@ When the player has found the selection range and has had the selector in that a
 The number of rounds in the minigame, the vanilla game only ever uses one, but enabling multiple would require multiple minigames to be solved in order to be counted as a victory.
 
 ### Length Of Keycode
-The length of the glyph combination to solve. The vanilla game never goes above five glyphs, however it seems you can fit up to 6 on the hack tool's display.
+The length of the glyph combination to solve. The vanilla game never goes above five glyphs, however you can just about fit up to 6 on the hack tool's display (the sixth glyph suffers from a visual bug however).
 
 ### Number Of Alarms
 This is a seemingly scrapped feature that would have had a secondary alarmed code to solve in the minigame. Looking at the UI flash files it seems that although this alarm code is generated with a length dependant on this value, it is not used anywhere in the minigame.
