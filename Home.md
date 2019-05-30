@@ -1,3 +1,9 @@
+**The LegendPlugin wiki is currently a work in progress, however will eventually cover the core scope of the entire mod tools. New pages are added regularly - aiming to be completed by September 2019!**
+
+
+***
+
+
 ### This project allows simple creation, distribution and installation of mods for Alien: Isolation.
 
 The Alien: Isolation mod tools allow the modification of...
