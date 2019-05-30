@@ -25,6 +25,8 @@ Difficulty settings specify how hard each hacking minigame should be depending o
 
 To edit the below settings, select a hack tool difficulty from the dropdown list and press "Load Difficulty". These difficulty IDs relate to the maximum difficulties in the "Tool Level Difficulties" section.
 
+To keep your changes, remember to save before you load a new difficulty level into the editor!
+
 ### Inner Selection Angle
 The angle in degrees to determine the inside of the selection angle that the player must match in order to be able to take part in the minigame.
 
