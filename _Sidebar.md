@@ -30,6 +30,10 @@
 * [Editing hack tool difficulties](https://github.com/MattFiler/LegendPlugin/wiki/Editing-hack-tool-difficulties)
 * [Editing material properties](https://github.com/MattFiler/LegendPlugin/wiki/Editing-material-properties)
 
+<br>
+
+* [Save/Load/Reset config changes](https://github.com/MattFiler/LegendPlugin/wiki/Save-Load-Reset-config-changes)
+
 ***
 
 ### Content Tools
