@@ -20,7 +20,7 @@ The main behaviour tree work is completed within Brainiac Designer, which utilis
 
 Once you've selected "Open Editor" in the "Behaviour Tree Tool", Brainiac will open. Follow these steps to get going...
 
-<img align="right" src="https://i.imgur.com/j4xsCzu.png" width="40%">
+<img align="right" src="https://i.imgur.com/bpKhrfA.png" width="40%">
 
 1. In the left-hand pane you can see all behaviour trees under the "Behaviours" category, and all available node groups under each "NodeGroup" category. Take some time to browse through all of the behaviours and check out how many nodes are available to use!
 2. To add a new node, drag it from a node group onto the workspace (with a behaviour loaded). Existing nodes will show you arrows where you can place a new node. To modify an existing node, click on it and use the parameters box on the right hand side of the Brainiac Designer window. To remove a node, click on it and press the delete key.
