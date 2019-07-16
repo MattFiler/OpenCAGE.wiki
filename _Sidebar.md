@@ -6,8 +6,8 @@
 
 ***
 
+* [Behaviour tree workflow](https://github.com/MattFiler/LegendPlugin/wiki/Behaviour-Tree-Workflow)
 * [LegendPlugin node documentation](https://github.com/MattFiler/LegendPlugin/wiki/LegendPlugin-Node-Documentation)
-* Behaviour tree workflow
 
 ***
 
