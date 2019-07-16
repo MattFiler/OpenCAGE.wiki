@@ -32,7 +32,7 @@
 
 <br>
 
-* [Save/Load/Reset config changes](https://github.com/MattFiler/LegendPlugin/wiki/Save-Load-Reset-config-changes)
+* [Save/Load/Reset config changes](https://github.com/MattFiler/LegendPlugin/wiki/Save,Load,Reset-config-changes)
 
 ***
 
