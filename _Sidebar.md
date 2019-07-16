@@ -30,7 +30,7 @@
 * Editing blueprint recipes
 * Editing graphical settings
 * [Editing hack tool difficulties](https://github.com/MattFiler/LegendPlugin/wiki/Editing-hack-tool-difficulties)
-* Editing material properties
+* [Editing material properties](https://github.com/MattFiler/LegendPlugin/wiki/Editing-material-properties)
 
 ***
 
