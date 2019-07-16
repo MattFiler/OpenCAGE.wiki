@@ -1,5 +1,10 @@
 * [Introduction](https://github.com/MattFiler/LegendPlugin/wiki)
 
+<br>
+
+* [Mission IDs](https://github.com/MattFiler/LegendPlugin/wiki/Mission-IDs)
+* [Map Names](https://github.com/MattFiler/LegendPlugin/wiki/Map-Names)
+
 ***
 
 ### Config Tools
