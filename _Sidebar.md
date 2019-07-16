@@ -39,7 +39,7 @@
 ***
 
 * Editing UI
-* Editing Textures
+* Editing textures
 
 ***
 
@@ -47,5 +47,5 @@
 
 ***
 
-* Editing Keycodes
-* Editing Text
+* [Editing keycodes](https://github.com/MattFiler/LegendPlugin/wiki/Editing-keycodes)
+* [Editing text](https://github.com/MattFiler/LegendPlugin/wiki/Editing-text)
