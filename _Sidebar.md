@@ -4,12 +4,10 @@
 
 ### Config Tools
 
-***
-
 * [Behaviour tree workflow](https://github.com/MattFiler/LegendPlugin/wiki/Behaviour-Tree-Workflow)
 * [LegendPlugin node documentation](https://github.com/MattFiler/LegendPlugin/wiki/LegendPlugin-Node-Documentation)
 
-***
+<br>
 
 * Editing difficulty settings
 * Editing senses
@@ -18,12 +16,12 @@
 * Editing character attributes 
 * Editing locomotion configurations
 
-***
+<br>
 
 * Editing item and inventory settings
 * Editing weapon ammo configurations
 
-***
+<br>
 
 * Editing movie playlists
 * Editing lighting and character shading settings
@@ -36,16 +34,12 @@
 
 ### Content Tools
 
-***
-
 * Editing UI
 * Editing textures
 
 ***
 
 ### Experimental Tools
-
-***
 
 * [Editing keycodes](https://github.com/MattFiler/LegendPlugin/wiki/Editing-keycodes)
 * [Editing text](https://github.com/MattFiler/LegendPlugin/wiki/Editing-text)
