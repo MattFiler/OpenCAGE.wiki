@@ -33,7 +33,7 @@
 
 ### Content Tools
 
-* Editing UI
+* [Editing UI](https://github.com/MattFiler/LegendPlugin/wiki/Editing-UI)
 * Editing textures
 
 ***
