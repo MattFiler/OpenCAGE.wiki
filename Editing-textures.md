@@ -1,6 +1,6 @@
 <img src="https://i.imgur.com/AktvWgJ.png" align="right" width="50%">
 
-The Alien: Isolation Mod Tools have the functionality to import and export textures from the game. Alien: Isolation uses a proprietary "TEX3" texture format, however most of these can be handled as DDS. The tool allows import/export of DDS textures with a variety of DDS versions supported. Some texture files do fail to convert however, and will cause issues. If you come across a broken texture file, please report it using the [GitHub Issues tab](https://github.com/MattFiler/LegendPlugin/issues).
+The Alien: Isolation Mod Tools have the functionality to import and export textures from the game. Alien: Isolation uses a proprietary "TEX4" texture format, however most of these can be handled as DDS. The tool allows import/export of DDS textures with a variety of DDS versions supported. Some texture files do fail to convert however, and will cause issues. If you come across a broken texture file, please report it using the [GitHub Issues tab](https://github.com/MattFiler/LegendPlugin/issues).
 
 At a later date, the tool is intended to support importing/exporting textures to more common formats such as JPG/PNG.
 
