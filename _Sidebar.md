@@ -1,18 +1,20 @@
-* [Introduction](https://github.com/MattFiler/LegendPlugin/wiki)
+* [Introduction](https://github.com/MattFiler/OpenCAGE/wiki)
 * --
-* [Mission IDs](https://github.com/MattFiler/LegendPlugin/wiki/Mission-IDs)
-* [Map Names](https://github.com/MattFiler/LegendPlugin/wiki/Map-Names)
+* [Mission IDs](https://github.com/MattFiler/OpenCAGE/wiki/Mission-IDs)
+* [Map Names](https://github.com/MattFiler/OpenCAGE/wiki/Map-Names)
+* --
+* [Launch Game](https://github.com/MattFiler/OpenCAGE/wiki/Launch-Game)
 
 ***
 
 ### Config Tools
 
-* [Behaviour tree workflow](https://github.com/MattFiler/LegendPlugin/wiki/Behaviour-Tree-Workflow)
-* [LegendPlugin node documentation](https://github.com/MattFiler/LegendPlugin/wiki/LegendPlugin-Node-Documentation)
+* [Behaviour tree workflow](https://github.com/MattFiler/OpenCAGE/wiki/Behaviour-Tree-Workflow)
+* [LegendPlugin node documentation](https://github.com/MattFiler/OpenCAGE/wiki/LegendPlugin-Node-Documentation)
 * --
 * Editing difficulty settings
 * Editing senses
-* [Editing alien configurations](https://github.com/MattFiler/LegendPlugin/wiki/Editing-Alien-Configurations)
+* [Editing alien configurations](https://github.com/MattFiler/OpenCAGE/wiki/Editing-Alien-Configurations)
 * Editing vision properties
 * Editing character attributes 
 * Editing locomotion configurations
@@ -24,21 +26,21 @@
 * Editing lighting and character shading settings
 * Editing blueprint recipes
 * Editing graphical settings
-* [Editing hack tool difficulties](https://github.com/MattFiler/LegendPlugin/wiki/Editing-hack-tool-difficulties)
-* [Editing material properties](https://github.com/MattFiler/LegendPlugin/wiki/Editing-material-properties)
+* [Editing hack tool difficulties](https://github.com/MattFiler/OpenCAGE/wiki/Editing-hack-tool-difficulties)
+* [Editing material properties](https://github.com/MattFiler/OpenCAGE/wiki/Editing-material-properties)
 * --
-* [Save/Load/Reset config changes](https://github.com/MattFiler/LegendPlugin/wiki/Save,Load,Reset-config-changes)
+* [Save/Load/Reset config changes](https://github.com/MattFiler/OpenCAGE/wiki/Save,Load,Reset-config-changes)
 
 ***
 
 ### Content Tools
 
-* [Editing UI](https://github.com/MattFiler/LegendPlugin/wiki/Editing-UI)
-* [Editing textures](https://github.com/MattFiler/LegendPlugin/wiki/Editing-textures)
+* [Editing UI](https://github.com/MattFiler/OpenCAGE/wiki/Editing-UI)
+* [Editing textures](https://github.com/MattFiler/OpenCAGE/wiki/Editing-textures)
 
 ***
 
 ### Experimental Tools
 
-* [Editing keycodes](https://github.com/MattFiler/LegendPlugin/wiki/Editing-keycodes)
-* [Editing text](https://github.com/MattFiler/LegendPlugin/wiki/Editing-text)
+* [Editing keycodes](https://github.com/MattFiler/OpenCAGE/wiki/Editing-keycodes)
+* [Editing text](https://github.com/MattFiler/OpenCAGE/wiki/Editing-text)
