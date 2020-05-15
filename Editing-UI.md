@@ -1,6 +1,6 @@
 <img src="https://i.imgur.com/keIfRKD.png" width="40%" align="right">
 
-The Alien: Isolation Mod Tools feature the ability to import/export files from the game's UI.PAK, an archive containing a mix of GFX, DDS, and HTML files.
+OpenCAGE features the ability to import/export files from the game's UI.PAK: an archive containing a mix of GFX, DDS, and HTML files.
 
 * GFX files are used for the main UI. They are Flash (similar to SWF) and can be read/edited by a Flash decompiler.
 * DDS files are used for images in the UI. They are Microsoft's Direct Draw Surface format.
@@ -13,7 +13,7 @@ Any file can be imported/exported to allow for full UI modification.
 To best handle editing exported files (and files for re-importing), a number of third party tools are available.
 
  * [JPEXS Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler) is recommended for opening and editing exported GFX files.
- * [DirectXTex](https://github.com/microsoft/DirectXTex/releases) compiled binary is recommended for converting to/from image DDS formats.
+ * [DirectXTex](https://github.com/microsoft/DirectXTex/releases) is recommended for converting to/from image DDS formats.
 
 # Opening the UI Tool
 
