@@ -1,4 +1,4 @@
-The Alien: Isolation Mod Tools provide the ability to view and edit any behaviour tree in the game through an open source toolkit: Brainiac Designer. Brainiac is included with the mod tools and tweaked to work better with the workflow. Follow the information here to learn how to open, edit, and save behaviour trees.
+OpenCAGE provides the ability to view and edit any behaviour tree in Alien: Isolation through an open source toolkit known as Brainiac Designer. Brainiac is included with the mod tools and tweaked to work better with the tool's workflow. Follow the information here to learn how to open, edit, and save behaviour trees.
 
 # General Workflow
 
@@ -16,7 +16,7 @@ Navigate to the "Behaviour Tree Tool" within the config editors. Here you will f
 
 ## Brainiac Designer
 
-The main behaviour tree work is completed within Brainiac Designer, which utilises a custom developed plugin nicknamed "LegendPlugin" - the same name used by the Creative Assembly's in-house implementation. To learn about what each node does within Brainiac, check out the [LegendPlugin Node Documentation](https://github.com/MattFiler/LegendPlugin/wiki/LegendPlugin-Node-Documentation) wiki page.
+The main behaviour tree work is completed within Brainiac Designer, which utilises a custom developed plugin nicknamed "LegendPlugin" - the same name used by the Creative Assembly's in-house implementation. To learn about what each node does within Brainiac, check out the [LegendPlugin Node Documentation](https://github.com/MattFiler/OpenCAGE/wiki/LegendPlugin-Node-Documentation) wiki page.
 
 Once you've selected "Open Editor" in the "Behaviour Tree Tool", Brainiac will open. Follow these steps to get going...
 
