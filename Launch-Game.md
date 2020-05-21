@@ -8,7 +8,7 @@ Select a map from the game out of the list, and the game will launch to it.
 
 The frontend map is the main menu, so select this if you wish to launch the game normally.
 
-Note: if you are running the game through Steam you will need to click onto the Steam client after launching if launching the game to a map other than frontend to accept the launch of the game (this is a Steam Security feature related to launch options).
+Note: if you are running the game through Steam you will need to click onto the Steam client after launching if launching the game to a map other than frontend to accept the launch of the game (this is a Steam security feature related to launch options).
 
 ## UI Tweaks
 
