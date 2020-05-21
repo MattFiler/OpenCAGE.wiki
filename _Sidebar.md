@@ -25,7 +25,7 @@
 * Editing movie playlists
 * Editing lighting and character shading settings
 * Editing blueprint recipes
-* Editing graphical settings
+* [Editing graphical settings](https://github.com/MattFiler/OpenCAGE/wiki/Editing-graphical-settings)
 * [Editing hack tool difficulties](https://github.com/MattFiler/OpenCAGE/wiki/Editing-hack-tool-difficulties)
 * [Editing material properties](https://github.com/MattFiler/OpenCAGE/wiki/Editing-material-properties)
 * --
