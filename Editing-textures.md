@@ -1,8 +1,10 @@
-<img src="https://i.imgur.com/AktvWgJ.png" align="right" width="50%">
+<img src="https://i.imgur.com/O4BbbZl.png" align="right" width="50%">
 
-The Alien: Isolation Mod Tools have the functionality to import and export textures from the game. Alien: Isolation uses a proprietary "TEX4" texture format, however most of these can be handled as DDS. The tool allows import/export of DDS textures with a variety of DDS versions supported. Some texture files do fail to convert however, and will cause issues. If you come across a broken texture file, please report it using the [GitHub Issues tab](https://github.com/MattFiler/LegendPlugin/issues).
+The Alien: Isolation Mod Tools have the functionality to import and export textures from the game. Alien: Isolation uses a proprietary "TEX4" texture format, however most of these can be handled as DDS. The tool allows import/export of DDS textures with a variety of DDS versions supported. Some texture files do fail to convert however, and will cause issues. If you come across a broken texture file, please report it using the [GitHub Issues tab](https://github.com/MattFiler/LegendPlugin/issues). A few failures are known (and expected) such as the SDF text files; since these are not DDS images!
 
-At a later date, the tool is intended to support importing/exporting textures to more common formats such as JPG/PNG.
+Early support for DDS conversion has been implemented into the toolkit, with the ability to import/export some textures as PNG available. This is not possible for all textures just yet due to format issues, however this is a work in progress!
+
+Similarly, preview support is also now available for some textures - select a texture in the editor to see it in the preview pane on the right side!
 
 # Recommended Tools
 
@@ -26,3 +28,5 @@ Click on a file in the left of the window to see more information about it on th
 # Exporting/Importing Textures
 
 To export a texture, select it from the list and press "Export" under "File Utilities". Similarly, press "Import" to import a new file.
+
+Some textures support PNG export/import. Select on the types dropdown in the save panel to see if this is the case for the texture you're working with! Typically the rule is that if the preview is working, you'll also have PNG support.
