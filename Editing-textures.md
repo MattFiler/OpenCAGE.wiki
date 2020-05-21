@@ -15,15 +15,11 @@ There are a few tools recommended for use when working with textures from Alien:
 
 # Exploring Textures
 
-Navigate to "Content Tools" and select "Texture Import/Export". You will be presented with the texture tool, this is a decompiled view of the game's texture archive for whatever map is selected in the bottom right of the window. To understand which map is which, check out [the wiki page](https://github.com/MattFiler/LegendPlugin/wiki/Map-Names).
+Navigate to "Content Tools" and select "Texture Import/Export". You will be presented with the texture tool, this is a decompiled view all of the game's texture archives. Changing a texture will update it across all maps in the game - as such, if you want to distribute a texture mod, you will need to package up all of the game's texture PAK and BIN files - located in the "DATA/ENV" folder.
 
-Every map in the game utilises its own textures, so to change a texture used across all maps, you will have to swap through each map in the editor's map select dropdown and replace the texture for each.
+In the tool's UI, all textures are shown in a hierarchical view on the left side of the window. Files are grouped into folders which can be expanded by pressing the "+" icon on their left hand side. Folders are represented by a folder icon, and files are represented by a file icon.
 
-Underneath the map selection dropdown is a button: "Launch Game To Selected Map". This will open Alien: Isolation to the map which is currently loaded into the texture tool which can be useful for quickly jumping into the game to test out edits. Be aware, as this functionality launches the game with certain parameters, you may have to tab into Steam for the game to open, where you will be presented with a launch options warning. This is an issue with Steam - not the mod tools!
-
-All textures within the loaded map's archive are displayed on the left of the screen. Files are grouped into folders which can be expanded by pressing the "+" icon on their left hand side. Folders are represented by a folder icon, and files are represented by a file icon.
-
-Click on a file in the left of the window to see more information about it on the right hand side.
+Click on a file in the left of the window to see more information about it on the right hand side, and to import/export it.
 
 # Exporting/Importing Textures
 
