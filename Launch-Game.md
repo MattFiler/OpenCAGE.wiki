@@ -2,7 +2,7 @@ OpenCAGE allows Alien: Isolation to launch with a number of configurations.
 
 ## Loading to a map
 
-By exploiting the game's benchmarking functionality, OpenCAGE can load Alien: Isolation directly into a map. This is useful for testing changes to a specific map's files, or for skipping straight to a moment in the game which you're after.
+By exploiting the game's benchmarking functionality, OpenCAGE can load Alien: Isolation directly into a map. This is useful for testing changes to a specific map's files, or for skipping straight to a moment in the game that you're after.
 
 Select a map from the game out of the list, and the game will launch to it.
 
@@ -20,7 +20,7 @@ To enable these options simply check the related checkbox above the launch butto
 
 If you enable the debug checkpoints option, debug checkpoints can be found in the pause menu under the "Load Game" option.
 
-Checkpoints are per-map, not per-mission. Load into a map to see all of its debug checkpoints. A debug checkpoint loads your game to a save state created by the developer, which can be useful for jumping around maps and getting to certain events when required.
+Checkpoints are per-map, not per-mission. Load into a map to see all of its debug checkpoints. A debug checkpoint loads your game into a specific state (configured by a Cathode script), which can be useful for jumping around maps and getting to certain events/missions when required.
 
 ### Accessing in-game map selection
 
