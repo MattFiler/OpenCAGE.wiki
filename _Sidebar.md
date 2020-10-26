@@ -40,7 +40,13 @@
 
 ***
 
-### Experimental Tools
+### Scripting Tools
+
+* [Introduction](https://github.com/MattFiler/OpenCAGE/wiki/Scripting-Intro)
+
+***
+
+### Other Experimental Tools
 
 * [Editing keycodes](https://github.com/MattFiler/OpenCAGE/wiki/Editing-keycodes)
 * [Editing text](https://github.com/MattFiler/OpenCAGE/wiki/Editing-text)
