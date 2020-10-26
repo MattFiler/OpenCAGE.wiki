@@ -1,3 +1,5 @@
+This wiki entry lists all available Cathode scripting nodes. Not all have been given a description just yet due to the sheer quantity available - however most are easy to understand from their name.
+
 ## AccessTerminal
 
 
