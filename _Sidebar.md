@@ -43,6 +43,7 @@
 ### Scripting Tools
 
 * [Introduction](https://github.com/MattFiler/OpenCAGE/wiki/Scripting-Introduction)
+* [Cathode node documentation](https://github.com/MattFiler/OpenCAGE/wiki/Cathode-Nodes)
 
 ***
 
