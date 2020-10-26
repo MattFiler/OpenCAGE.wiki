@@ -4,6 +4,8 @@ All scripts for the game are available to add as a node in CAGE. Adding a script
 
 OpenCAGE currently allows minor script editing functionality through an "alpha" release of my Cathode scripting tool. Eventually the goal is to have a fully 3D editor with graphical flowgraph support, but while work continues on understanding how to fully parse the COMMANDS.PAK format, the alpha tool's feature set is limited, with a limited UI.
 
+Some functionality in this alpha editor is still a work in progress, so some buttons may be disabled for the time being. This is not a bug!
+
 ## Loading a script
 
 To edit a script, launch the editor by going to "Experimental Tools" > "Edit Cathode Scripts". You can then select a level from the game in the dropdown in the top left and press "Load".
