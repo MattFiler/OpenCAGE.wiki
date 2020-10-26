@@ -42,7 +42,7 @@
 
 ### Scripting Tools
 
-* [Introduction](https://github.com/MattFiler/OpenCAGE/wiki/Scripting-Intro)
+* [Introduction](https://github.com/MattFiler/OpenCAGE/wiki/Scripting-Introduction)
 
 ***
 
