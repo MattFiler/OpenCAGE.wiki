@@ -12,7 +12,9 @@ To edit a script, launch the editor by going to "Experimental Tools" > "Edit Cat
 
 All flowgraphs (scripts) will be displayed in the hierarchy on the left hand side of the toolset.
 
-Select a script and you will then see all of the nodes contained within that flowgraph. You can select each node to load up its parameters and links. Imagine the UE4 Blueprint interface when thinking of these links - parent links come in to the node on the left hand side, and child links go out on the right.
+Select a script and you will then see all of the nodes contained within that flowgraph. Nodes are displayed with their name, and their type in brackets after. To view all available node types, [click here](https://github.com/MattFiler/OpenCAGE/wiki/Cathode-Nodes).
+
+You can select each node to load up its parameters and links. Imagine the UE4 Blueprint interface when thinking of node child/parent links - parent links come in to the node on the left hand side, and child links go out on the right.
 
 ## Editing a script
 
