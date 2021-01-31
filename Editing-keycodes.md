@@ -1,3 +1,7 @@
+***2021: This functionality has been deprecated and is now possible by utilising the scripting tools.***
+
+===
+
 <img align="right" src="https://i.imgur.com/EHkYPpJ.png" width="50%">
 
 The Alien: Isolation Mod Tools provide the ability to edit any in-game keycode. Editing a keycode will not only change the game's scripting to use your new code for the door/locker keypad, but it will also update all localisation files to inform the player through subtitles and Sevastolink terminals of the new code. For example, when finding out the medical password in Mission 5, if you edit it from _1702_, the Sevastolink memo will be changed along with all subtitles for further character dialogue.
