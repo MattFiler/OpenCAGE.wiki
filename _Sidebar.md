@@ -45,10 +45,3 @@
 * [Introduction](https://github.com/MattFiler/OpenCAGE/wiki/Scripting-Introduction)
 * [Cathode nodes](https://github.com/MattFiler/OpenCAGE/wiki/Cathode-Nodes)
 * [Cathode interfaces](https://github.com/MattFiler/OpenCAGE/wiki/Cathode-Interfaces)
-
-***
-
-### Other Experimental Tools
-
-* [Editing keycodes](https://github.com/MattFiler/OpenCAGE/wiki/Editing-keycodes)
-* [Editing text](https://github.com/MattFiler/OpenCAGE/wiki/Editing-text)
