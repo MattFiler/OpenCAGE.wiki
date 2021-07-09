@@ -45,3 +45,4 @@
 * [Introduction](https://github.com/MattFiler/OpenCAGE/wiki/Scripting-Introduction)
 * [Cathode nodes](https://github.com/MattFiler/OpenCAGE/wiki/Cathode-Nodes)
 * [Cathode interfaces](https://github.com/MattFiler/OpenCAGE/wiki/Cathode-Interfaces)
+* [Cathode enums](https://github.com/MattFiler/OpenCAGE/wiki/Cathode-Enums)
