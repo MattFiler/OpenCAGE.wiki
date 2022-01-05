@@ -199,6 +199,11 @@
  * persist_on_callback
  * allow_physics
 
+## AttachmentInterface
+ * attach_on_reset
+ * attachment
+ * position
+
 ## Benchmark
  * benchmark_name
  * save_stats
@@ -218,8 +223,6 @@
 
 ## BlendLowResFrame
  * blend_value
- * CharacterMonitor
- * character
 
 ## BloomSettings
  * frame_buffer_scale
@@ -501,6 +504,9 @@
  * command_started
  * override_all_ai
 
+## CharacterMonitor
+ * character
+
 ## CharacterShivaArms
 
 ## CharacterTypeMonitor
@@ -734,6 +740,9 @@
  * update_near
  * update_far
 
+## CloseableInterface
+ * open_on_reset
+
 ## CMD_AimAt
  * finished
  * AimTarget
@@ -959,6 +968,23 @@
  * green_tint
  * blue_tint
 
+## CompositeInterface
+ * is_template
+ * local_only
+ * suspend_on_reset
+ * deleted
+ * is_shared
+ * requires_script_for_current_gen
+ * requires_script_for_next_gen
+ * convert_to_physics
+ * delete_standard_collision
+ * delete_ballistic_collision
+ * disable_display
+ * disable_collision
+ * disable_simulation
+ * mapping
+ * include_in_planar_reflections
+
 ## CompoundVolume
  * event
 
@@ -1118,8 +1144,6 @@
  * max_string_length
  * scroll_speed
  * show_distance_from_target
- * DebugPositionMarker
- * world_pos
 
 ## DebugGraph
  * Inputs
@@ -1139,6 +1163,9 @@
 ## DebugObjectMarker
  * marked_object
  * marked_name
+
+## DebugPositionMarker
+ * world_pos
 
 ## DebugText
  * duration_finished
@@ -1384,6 +1411,8 @@
  * holster_scale
  * weapon_handedness
 
+## EvaluatorInterface
+
 ## ExclusiveMaster
  * active_objects
  * inactive_objects
@@ -1399,7 +1428,6 @@
 
 ## FakeAILightSourceInPlayersHand
  * radius
- * pos
 
 ## FilmGrainSettings
  * low_lum_amplifier
@@ -1415,6 +1443,8 @@
  * unadapted_low_lum_amplifier
  * unadapted_mid_lum_amplifier
  * unadapted_high_lum_amplifier
+
+## Filter
 
 ## FilterAbsorber
  * output
@@ -1899,6 +1929,10 @@
 ## GameStateChanged
  * mission_number
 
+## GateInterface
+ * open_on_reset
+ * lock_on_reset
+
 ## GateResourceInterface
  * gate_status_changed
  * request_open_on_reset
@@ -1910,6 +1944,33 @@
  * is_open
  * is_locked
  * gate_status
+
+## GCIP_WorldPickup
+ * spawn_completed
+ * pickup_collected
+ * Pipe
+ * Gasoline
+ * Explosive
+ * Battery
+ * Blade
+ * Gel
+ * Adhesive
+ * BoltGun Ammo
+ * Revolver Ammo
+ * Shotgun Ammo
+ * BoltGun
+ * Revolver
+ * Shotgun
+ * Flare
+ * Flamer Fuel
+ * Flamer
+ * Scrap
+ * Torch Battery
+ * Torch
+ * Cattleprod Ammo
+ * Cattleprod
+ * StartOnReset
+ * MissionNumber
 
 ## GenericHighlightEntity
  * highlight_geometry
@@ -2170,6 +2231,8 @@
  * include_physics
 
 ## InhibitActionsUntilRelease
+
+## InspectorInterface
 
 ## IntegerAbsolute
 
@@ -2672,6 +2735,8 @@
  * alpha_light_scale_y
  * alpha_light_average_normal
 
+## ModifierInterface
+
 ## MonitorActionMap
  * on_pressed_use
  * on_released_use
@@ -2829,45 +2894,6 @@
  * rtpc_set_return_mode
  * rtpc_return_value
 
-## n:\content\build\library\archetypes\gameplay\gcip_worldpickup
- * spawn_completed
- * pickup_collected
- * Pipe
- * Gasoline
- * Explosive
- * Battery
- * Blade
- * Gel
- * Adhesive
- * BoltGun Ammo
- * Revolver Ammo
- * Shotgun Ammo
- * BoltGun
- * Revolver
- * Shotgun
- * Flare
- * Flamer Fuel
- * Flamer
- * Scrap
- * Torch Battery
- * Torch
- * Cattleprod Ammo
- * Cattleprod
- * StartOnReset
- * MissionNumber
-
-## n:\content\build\library\archetypes\script\gameplay\torch_control
- * torch_switched_off
- * torch_switched_on
- * character
-
-## n:\content\build\library\ayz\animation\logichelpers\playforminduration
- * timer_expired
- * first_animation_started
- * next_animation
- * all_animations_finished
- * MinDuration
-
 ## NavMeshArea
  * position
  * half_dimensions
@@ -2910,6 +2936,8 @@
  * time_elapsed_sec
  * time_left_sec
  * duration
+
+## NetworkProxy
 
 ## NonInteractiveWater
  * water_resource
@@ -2989,9 +3017,6 @@
 ## NPC_ClearPursuitArea
 
 ## NPC_Coordinator
- * Target
- * trigger_on_start
- * CheckAllNPCs
 
 ## NPC_Debug_Menu_Item
  * character
@@ -3068,6 +3093,10 @@
  * SearchingLastSensed
  * Aware
  * on_changed
+ * NPC_Coordinator
+ * Target
+ * trigger_on_start
+ * CheckAllNPCs
 
 ## NPC_MeleeContext
  * ConvergePos
@@ -3261,6 +3290,7 @@
  * SearchingArea
  * SearchingLastSensed
  * Aware
+ * NPC_Coordinator
 
 ## NPC_Squad_GetAwarenessWatermark
  * All_Dead
@@ -3270,6 +3300,7 @@
  * SearchingArea
  * SearchingLastSensed
  * Aware
+ * NPC_Coordinator
 
 ## NPC_StopAiming
 
@@ -3826,6 +3857,13 @@
  * weapon_type
  * ammo_percentage_in_clip
 
+## PlayForMinDuration
+ * timer_expired
+ * first_animation_started
+ * next_animation
+ * all_animations_finished
+ * MinDuration
+
 ## PointAt
  * origin
  * target
@@ -3912,6 +3950,10 @@
  * electrical_arc_range
  * water_flow_range
  * gas_dispersion_range
+
+## ProxyInterface
+ * proxy_filter_targets
+ * proxy_enable_on_reset
 
 ## QueryGCItemPool
  * count
@@ -4254,6 +4296,22 @@
  * on_finished
  * time
 
+## ScriptInterface
+ * delete_me
+ * name
+
+## ScriptVariable
+ * on_changed
+ * on_restored
+
+## SensorAttachmentInterface
+ * start_on_reset
+ * pause_on_reset
+
+## SensorInterface
+ * start_on_reset
+ * pause_on_reset
+
 ## SetAsActiveMissionLevel
  * clear_level
 
@@ -4271,6 +4329,8 @@
 ## SetEnum
  * Output
  * initial_value
+
+## SetEnumString
 
 ## SetFloat
 
@@ -4338,7 +4398,6 @@
 ## SetString
  * Output
  * initial_value
- * SetEnumString
 
 ## SetSubObjective
  * target_position
@@ -4839,6 +4898,11 @@
 
 ## TogglePlayerTorch
 
+## Torch_Control
+ * torch_switched_off
+ * torch_switched_on
+ * character
+
 ## TorchDynamicMovement
  * start_on_reset
  * torch
@@ -4848,6 +4912,8 @@
  * max_target_displacement
  * position_damping
  * target_damping
+
+## TransformerInterface
 
 ## TRAV_1ShotClimbUnder
  * OnEnter
@@ -5470,7 +5536,8 @@
 ## VariableEnum
  * initial_value
  * is_persistent
- * VariableEnumString
+
+## VariableEnumString
 
 ## VariableFilterObject
 
@@ -5641,7 +5708,8 @@
  * passed
  * failed
  * damage_threshold
- * WEAPON_DidHitSomethingFilter
+
+## WEAPON_DidHitSomethingFilter
  * passed
  * failed
 
@@ -5725,6 +5793,12 @@
  * ZoneB
  * exclude_streaming
 
+## ZoneInterface
+ * on_loaded
+ * on_unloaded
+ * on_streaming
+ * force_visible_on_load
+
 ## ZoneLink
  * ZoneA
  * ZoneB
@@ -5733,4 +5807,3 @@
 ## ZoneLoaded
  * on_loaded
  * on_unloaded
-
