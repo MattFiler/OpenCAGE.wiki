@@ -2,13 +2,9 @@ OpenCAGE allows Alien: Isolation to launch with a number of configurations.
 
 ## Loading to a map
 
-By exploiting the game's benchmarking functionality, OpenCAGE can load Alien: Isolation directly into a map. This is useful for testing changes to a specific map's files, or for skipping straight to a moment in the game that you're after.
+By patching the game's binary, OpenCAGE can load directly into a map. This is useful for testing changes to a specific map's files, or for skipping straight to a moment in the game that you're after. Just simply select a map from the main UI to load to it.
 
-Select a map from the game out of the list, and the game will launch to it.
-
-The frontend map is the main menu, so select this if you wish to launch the game normally.
-
-Note: if you are running the game through Steam you will need to click onto the Steam client after launching if launching the game to a map other than frontend to accept the launch of the game (this is a Steam security feature related to launch options).
+The "Frontend" map is the main menu, so select this if you wish to launch the game normally.
 
 ## UI Tweaks
 
@@ -25,3 +21,17 @@ Checkpoints are per-map, not per-mission. Load into a map to see all of its debu
 ### Accessing in-game map selection
 
 If you enable the in-game map selection option, this can be found on the main menu where you would usually load a save.
+
+## Additional hooks/patches
+
+Other options are available for the Steam version of the game, which include...
+
+### Cinematic Tools
+
+OpenCAGE ships with a fork of Matti Hietanen's Cinematic Tools for Alien: Isolation. Check the "Enable Cinematic Tools" option to inject the tool into your game once it starts up.
+
+### UI Memory Overlay
+
+Alien: Isolation has a variety of debug renderers, one of which is "cUI" which is included in the released build of the game. By re-importing debug_font assets, OpenCAGE can enable the cUI rendering. Check "Enable UI Memory Overlay" to patch the game's binary to show the UI performance stats using cUI.
+
+cUI is separate to text that would be rendered by Cathode DebugText and DebugTextStacking calls.
