@@ -24,9 +24,9 @@ If you enable the in-game map selection option, this can be found on the main me
 
 ## Additional hooks/patches
 
-Other options are available for the Steam version of the game, which include...
+Other options are available through reverse engineering the game's binary, which include...
 
-### Cinematic Tools
+### Cinematic Tools [STEAM ONLY]
 
 OpenCAGE ships with a fork of Matti Hietanen's Cinematic Tools for Alien: Isolation. Check the "Enable Cinematic Tools" option to inject the tool into your game once it starts up.
 
