@@ -1,11 +1,3 @@
-**The OpenCAGE wiki is currently a work in progress, however will eventually cover the core scope of the entire toolset.**
+Welcome to the OpenCAGE Wiki! Find information here about the interfaces within the toolkit.
 
-**New pages are added regularly - aiming to be completed soon!**
-
-
-***
-
-
-Select a topic from the sidebar
-
-==============================>
+Additional technical information is available on the [CathodeLib Wiki](https://github.com/OpenCAGE/CathodeLib/wiki).
