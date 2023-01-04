@@ -30,6 +30,10 @@ Other options are available through reverse engineering the game's binary, which
 
 OpenCAGE ships with a fork of Matti Hietanen's Cinematic Tools for Alien: Isolation. Check the "Enable Cinematic Tools" option to inject the tool into your game once it starts up.
 
+### Hot Reloading [STEAM ONLY]
+
+Enabling hot reloading gives you the option to press the "INSERT" key in-game to reload the current level. This is super useful for debugging scripts without restarting the game every time!
+
 ### UI Memory Overlay
 
 Alien: Isolation has a variety of debug renderers, one of which is "cUI" which is included in the released build of the game. By re-importing debug_font assets, OpenCAGE can enable the cUI rendering. Check "Enable UI Memory Overlay" to patch the game's binary to show the UI performance stats using cUI.
