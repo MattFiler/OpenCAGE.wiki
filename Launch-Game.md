@@ -39,3 +39,13 @@ Enabling hot reloading gives you the option to press the "INSERT" key in-game to
 Alien: Isolation has a variety of debug renderers, one of which is "cUI" which is included in the released build of the game. By re-importing debug_font assets, OpenCAGE can enable the cUI rendering. Check "Enable UI Memory Overlay" to patch the game's binary to show the UI performance stats using cUI.
 
 cUI is separate to text that would be rendered by Cathode DebugText and DebugTextStacking calls.
+
+### No UI
+
+This patches the game's binary to enable "no ui" mode, which will remove almost all elements. Be aware, this may make the game unplayable in certain sections, but is good for screenshots!
+
+### Patch Current-Gen Optimisations
+
+Alien: Isolation's scripting engine includes a flag called `requires_script_for_current_gen` which disables script logic when unset on a Composite. As Creative Assembly opted to use 32-bit for the game's PC release, this flag is incorrectly listened to in the PC version, disabling any scripts that were intended to be left out of "current gen" builds (Xbox 360, PS3). 
+
+Enabling this launcher option patches the game's binary to ignore the current gen flag, re-enabling any scripts intended to be disabled on older hardware. In the vanilla game, this will fix things such as static elevator and transit lights, and enable additional monitors and effects around the environment.
