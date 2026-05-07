@@ -1,3 +1,3 @@
-Welcome to the OpenCAGE Wiki! Find information here about the interfaces within the toolkit.
+If you're looking for the OpenCAGE docs, you can find them over on [opencage.co.uk](https://opencage.co.uk/docs/)!
 
-Additional technical information is available on the [CathodeLib Wiki](https://github.com/OpenCAGE/CathodeLib/wiki).
+If there's a feature that isn't documented there just yet, please open an issue on GitHub and it will be prioritised.
