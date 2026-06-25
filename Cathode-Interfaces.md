@@ -1,1 +1,0 @@
-This can now be found over on the [OpenCAGE Documentation](https://opencage.co.uk/docs/cathode-entities/) website!
